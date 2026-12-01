@@ -1,0 +1,5 @@
+numpy>=1.21
+scipy
+astropy>=5.0
+photutils>=1.5,<2
+astroalign
